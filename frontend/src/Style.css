@@ -1,0 +1,13 @@
+/* Fix link colors */
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+.glow {
+  text-shadow: 0 0 10px #facc15, 0 0 25px #eab308, 0 0 50px #ca8a04;
+}
+
+.photo {
+  filter: drop-shadow(0 0 15px #eab308);
+}

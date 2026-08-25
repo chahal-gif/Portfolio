@@ -1,0 +1,78 @@
+{
+  "hash": "3a7a7fc6",
+  "configHash": "7b5c4c90",
+  "lockfileHash": "1cec1a52",
+  "browserHash": "17a7ac72",
+  "optimized": {
+    "react-dom": {
+      "src": "../../react-dom/index.js",
+      "file": "react-dom.js",
+      "fileHash": "47df8b51",
+      "needsInterop": true
+    },
+    "react-dom/client": {
+      "src": "../../react-dom/client.js",
+      "file": "react-dom_client.js",
+      "fileHash": "15920013",
+      "needsInterop": true
+    },
+    "react-icons/ci": {
+      "src": "../../react-icons/ci/index.mjs",
+      "file": "react-icons_ci.js",
+      "fileHash": "c0ee146d",
+      "needsInterop": false
+    },
+    "react-icons/fa": {
+      "src": "../../react-icons/fa/index.mjs",
+      "file": "react-icons_fa.js",
+      "fileHash": "9de60acf",
+      "needsInterop": false
+    },
+    "react-icons/fa6": {
+      "src": "../../react-icons/fa6/index.mjs",
+      "file": "react-icons_fa6.js",
+      "fileHash": "ad04271d",
+      "needsInterop": false
+    },
+    "react-icons/si": {
+      "src": "../../react-icons/si/index.mjs",
+      "file": "react-icons_si.js",
+      "fileHash": "49ae57f7",
+      "needsInterop": false
+    },
+    "react-router": {
+      "src": "../../react-router/dist/development/index.mjs",
+      "file": "react-router.js",
+      "fileHash": "2015b5be",
+      "needsInterop": false
+    },
+    "react": {
+      "src": "../../react/index.js",
+      "file": "react.js",
+      "fileHash": "bf6aa7c9",
+      "needsInterop": true
+    },
+    "react/jsx-dev-runtime": {
+      "src": "../../react/jsx-dev-runtime.js",
+      "file": "react_jsx-dev-runtime.js",
+      "fileHash": "9909c6ff",
+      "needsInterop": true
+    },
+    "react/jsx-runtime": {
+      "src": "../../react/jsx-runtime.js",
+      "file": "react_jsx-runtime.js",
+      "fileHash": "fbf28db6",
+      "needsInterop": true
+    }
+  },
+  "chunks": {
+    "iconBase-546t_kT7": {
+      "file": "iconBase-546t_kT7.js",
+      "isDynamicEntry": false
+    },
+    "react-TUYU05Ph": {
+      "file": "react-TUYU05Ph.js",
+      "isDynamicEntry": false
+    }
+  }
+}
